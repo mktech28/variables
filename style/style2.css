@@ -1,0 +1,13 @@
+              @import url(veriables/verable.css);
+              .container {
+            display: flex;
+        }
+        .box {
+            width: 200px;
+            height: 200px;
+            background: var(--primary-color);
+            margin-right: 10px;
+            border: 1px solid var(--secondary-color);
+            box-shadow: 4px 4px var(--danger-color);
+        }
+    
